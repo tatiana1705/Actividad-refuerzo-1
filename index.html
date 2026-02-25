@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Refuerzo Lógica Proposicional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Refuerzo - Lógica Computacional</h1>
+<div class="descripcion">
+    <p>
+        🎯 <strong>Objetivo del juego:</strong> Emparejar correctamente cada concepto de lógica 
+        con su definición correspondiente.
+    </p>
+    <p>
+        🧠 Arrastra los conceptos de la columna derecha hacia la definición correcta 
+        en la columna izquierda antes de que el tiempo termine.
+    </p>
+    <p>
+        ⏳ Dispones de 60 segundos. Al finalizar, presiona el botón 
+        <strong>Verificar</strong> para conocer tu puntuación.
+    </p>
+</div>
+<div class="container">
+
+    <div class="column">
+        <h2>Definiciones</h2>
+        <div class="dropzone" data-match="Lógica">Su objetivo son los razonamientos</div>
+        <div class="dropzone" data-match="Razonamiento">Es una secuencia de frases donde la conclusión se desprende de las premisas</div>
+        <div class="dropzone" data-match="Lenguaje Natural">Es el vehículo por excelencia de la comunicación</div>
+        <div class="dropzone" data-match="Lenguaje Formal">Construcciones artificiales creadas para un área de conocimiento</div>
+        <div class="dropzone" data-match="Átomo">Formalización de una frase declarativa indivisible</div>
+        <div class="dropzone" data-match="Conectivas">Operadores que permiten construcciones más complejas</div>
+        <div class="dropzone" data-match="Formalizar">Traducir del lenguaje natural al lenguaje lógico</div>
+        <div class="dropzone" data-match="Validar Razonamiento">Demostrar que el paso de premisas a conclusión es legítimo</div>
+    </div>
+
+    <div class="column">
+        <h2>Conceptos</h2>
+        <div class="draggable" draggable="true">Lógica</div>
+        <div class="draggable" draggable="true">Razonamiento</div>
+        <div class="draggable" draggable="true">Lenguaje Natural</div>
+        <div class="draggable" draggable="true">Lenguaje Formal</div>
+        <div class="draggable" draggable="true">Átomo</div>
+        <div class="draggable" draggable="true">Conectivas</div>
+        <div class="draggable" draggable="true">Formalizar</div>
+        <div class="draggable" draggable="true">Validar Razonamiento</div>
+    </div>
+
+</div>
+
+<div class="controls">
+    <button onclick="verificar()">Verificar</button>
+    <p id="resultado"></p>
+    <p id="timer">Tiempo: 60</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<button onclick="reiniciar()">Reiniciar</button>
